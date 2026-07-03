@@ -1,0 +1,5 @@
+scope,scenario,matrix,recommended_rho,method,status,pdr,seed_violation_rate,pdr_loss_vs_drcigma,under_delta_vs_drcigma,actions
+seed0_true_controller_smoke,n360,aloha,0.002,DR-CIGMA-R-0.002,no_seed0_point_meets_mean_sla,0.209777,1.0,0.013763999999999998,-0.0004745999999999917,10.0
+seed0_true_controller_smoke,n360,goursaud,0.002,DR-CIGMA-R-0.002,no_seed0_point_meets_mean_sla,0.288087,1.0,0.018510000000000026,-0.0004745999999999917,10.0
+seed0_true_controller_smoke,n480,aloha,0.0,DR-CIGMA-R-0,no_seed0_point_meets_mean_sla,0.17757,1.0,0.007549,-0.0032351000000000046,15.0
+seed0_true_controller_smoke,n480,goursaud,0.0,DR-CIGMA-R-0,no_seed0_point_meets_mean_sla,0.249101,1.0,0.014379000000000003,-0.0032351000000000046,15.0

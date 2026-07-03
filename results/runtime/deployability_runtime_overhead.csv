@@ -1,0 +1,13 @@
+scenario,method,runs,runtime_s_total_for_10_runs,runtime_s_mean_per_run,actions_per_window,sf_actions,phase_actions,base_risk_delta,target_reduction,action_budget_fraction,estimated_overhead_8B,estimated_overhead_16B,estimated_overhead_32B,deployment_readiness_interpretation
+n360,ADR,10,0.00,0.0000,0.0,0.0,0.0,0.000,0.000,0.0000,0.0,0.0,0.0,"bounded slow-timescale controller update, not packet-level scheduling"
+n360,FADR-Budget,10,0.01,0.0010,36.0,36.0,0.0,0.000,0.000,0.1000,288.0,576.0,1152.0,"bounded slow-timescale controller update, not packet-level scheduling"
+n360,EXPLoRa-C-Budget,10,0.01,0.0010,36.0,36.0,0.0,0.000,0.000,0.1000,288.0,576.0,1152.0,"bounded slow-timescale controller update, not packet-level scheduling"
+n360,Full,10,35.95,3.5950,36.0,18.4,17.5,0.000,0.000,0.1000,288.0,576.0,1152.0,"bounded slow-timescale controller update, not packet-level scheduling"
+n360,RiskB12,10,224.48,22.4480,25.9,25.9,0.0,4.293,0.702,0.0719,207.2,414.4,828.8,"bounded slow-timescale controller update, not packet-level scheduling"
+n360,RiskB16,10,355.79,35.5790,34.9,34.9,0.0,5.727,0.771,0.0969,279.2,558.4,1116.8,"bounded slow-timescale controller update, not packet-level scheduling"
+n480,ADR,10,0.00,0.0000,0.0,0.0,0.0,0.000,0.000,0.0000,0.0,0.0,0.0,"bounded slow-timescale controller update, not packet-level scheduling"
+n480,FADR-Budget,10,0.01,0.0010,48.0,48.0,0.0,0.000,0.000,0.1000,384.0,768.0,1536.0,"bounded slow-timescale controller update, not packet-level scheduling"
+n480,EXPLoRa-C-Budget,10,0.02,0.0020,48.0,48.0,0.0,0.000,0.000,0.1000,384.0,768.0,1536.0,"bounded slow-timescale controller update, not packet-level scheduling"
+n480,Full,10,84.49,8.4490,48.0,26.6,21.4,0.000,0.000,0.1000,384.0,768.0,1536.0,"bounded slow-timescale controller update, not packet-level scheduling"
+n480,RiskB12,10,457.61,45.7610,32.3,32.3,0.0,5.736,1.050,0.0673,258.4,516.8,1033.6,"bounded slow-timescale controller update, not packet-level scheduling"
+n480,RiskB16,10,660.16,66.0160,43.4,43.4,0.0,7.642,1.159,0.0904,347.2,694.4,1388.8,"bounded slow-timescale controller update, not packet-level scheduling"

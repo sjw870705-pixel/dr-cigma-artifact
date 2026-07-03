@@ -1,0 +1,17 @@
+epsilon_pp,scenario,matrix,method,ablation,pdr,interference,under_sensitivity,expected_feasible,seed_violation_rate,tau_interference,tau_under_sensitivity
+0.8,n360,aloha,DR-CIGMA-Base,no risk-constrained target budget,0.1887902,0.1224344,0.05954552,True,0.2,0.1304346,0.06793257
+0.8,n360,aloha,DR-CIGMA-C,conservative target / pre-RiskB16,0.2086392,0.1219761,0.06563304,True,0.6,0.1304346,0.06793257
+0.8,n360,aloha,DR-CIGMA-NB,no cumulative risk budget,0.2166007,0.1208552,0.06701551,True,0.6,0.1304346,0.06793257
+0.8,n360,aloha,DR-CIGMA,full DR-CIGMA,0.2149615,0.121134,0.06668907,True,0.6,0.1304346,0.06793257
+0.8,n360,goursaud,DR-CIGMA-Base,no risk-constrained target budget,0.2636708,0.10318219,0.05954552,True,0.2,0.11227825,0.06793257
+0.8,n360,goursaud,DR-CIGMA-C,conservative target / pre-RiskB16,0.2840821,0.10299732,0.06563304,True,0.6,0.11227825,0.06793257
+0.8,n360,goursaud,DR-CIGMA-NB,no cumulative risk budget,0.293628,0.10112081,0.06701551,True,0.6,0.11227825,0.06793257
+0.8,n360,goursaud,DR-CIGMA,full DR-CIGMA,0.2923024,0.1013626,0.06668907,True,0.6,0.11227825,0.06793257
+0.8,n480,aloha,DR-CIGMA-Base,no risk-constrained target budget,0.1359378,0.1274848,0.04716431,True,0.5,0.1281682,0.05408732
+0.8,n480,aloha,DR-CIGMA-C,conservative target / pre-RiskB16,0.1516651,0.1275641,0.0515642,True,0.7,0.1281682,0.05408732
+0.8,n480,aloha,DR-CIGMA-NB,no cumulative risk budget,0.162717,0.12793480000000002,0.05373585,True,0.8,0.1281682,0.05408732
+0.8,n480,aloha,DR-CIGMA,full DR-CIGMA,0.1584849,0.1276572,0.05317919,True,0.6,0.1281682,0.05408732
+0.8,n480,goursaud,DR-CIGMA-Base,no risk-constrained target budget,0.2044173,0.10949344,0.04716431,True,0.5,0.11233915,0.05408732
+0.8,n480,goursaud,DR-CIGMA-C,conservative target / pre-RiskB16,0.22235850000000001,0.1089448,0.0515642,True,0.5,0.11233915,0.05408732
+0.8,n480,goursaud,DR-CIGMA-NB,no cumulative risk budget,0.23641109999999999,0.10878738,0.05373585,True,0.6,0.11233915,0.05408732
+0.8,n480,goursaud,DR-CIGMA,full DR-CIGMA,0.2315274,0.10900019,0.05317919,True,0.5,0.11233915,0.05408732

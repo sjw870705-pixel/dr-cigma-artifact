@@ -1,0 +1,25 @@
+dataset,window,messages,active_gateways,mean_diversity,p95_diversity,gateway_load_gini,top_gateway_share,sf_entropy,near_margin_rate,controller_observation
+Brno,1,127,19,4.047,9.000,0.540,0.156,0.000,0.012,gateway/SF/risk state changes across sequential trace windows
+Brno,2,127,22,2.929,10.000,0.423,0.183,0.000,0.056,gateway/SF/risk state changes across sequential trace windows
+Brno,3,127,26,3.976,9.000,0.575,0.125,0.000,0.036,gateway/SF/risk state changes across sequential trace windows
+Brno,4,128,22,3.188,7.000,0.518,0.154,0.000,0.034,gateway/SF/risk state changes across sequential trace windows
+Brno,5,127,20,3.913,10.000,0.468,0.127,0.000,0.034,gateway/SF/risk state changes across sequential trace windows
+Brno,6,127,21,4.598,9.000,0.511,0.147,0.000,0.034,gateway/SF/risk state changes across sequential trace windows
+Brno,7,127,22,5.512,11.000,0.562,0.159,0.000,0.026,gateway/SF/risk state changes across sequential trace windows
+Brno,8,128,18,5.250,9.000,0.476,0.137,0.000,0.018,gateway/SF/risk state changes across sequential trace windows
+Brno,9,127,21,5.181,8.000,0.542,0.143,0.000,0.018,gateway/SF/risk state changes across sequential trace windows
+Brno,10,127,17,5.858,8.000,0.535,0.152,0.000,0.015,gateway/SF/risk state changes across sequential trace windows
+Brno,11,127,29,4.976,9.000,0.542,0.122,0.000,0.033,gateway/SF/risk state changes across sequential trace windows
+Brno,12,128,21,3.000,8.000,0.576,0.211,0.000,0.036,gateway/SF/risk state changes across sequential trace windows
+Antwerp,1,10869,39,2.779,7.000,0.591,0.101,1.370,,gateway/SF/risk state changes across sequential trace windows
+Antwerp,2,10869,39,2.773,7.000,0.591,0.102,1.333,,gateway/SF/risk state changes across sequential trace windows
+Antwerp,3,10869,42,2.760,7.000,0.620,0.101,1.366,,gateway/SF/risk state changes across sequential trace windows
+Antwerp,4,10869,39,2.765,7.000,0.591,0.100,1.356,,gateway/SF/risk state changes across sequential trace windows
+Antwerp,5,10869,39,2.739,7.000,0.592,0.105,1.364,,gateway/SF/risk state changes across sequential trace windows
+Antwerp,6,10869,40,2.743,7.000,0.604,0.101,1.359,,gateway/SF/risk state changes across sequential trace windows
+Antwerp,7,10869,42,2.767,7.000,0.618,0.098,1.385,,gateway/SF/risk state changes across sequential trace windows
+Antwerp,8,10869,41,2.764,7.000,0.609,0.101,1.390,,gateway/SF/risk state changes across sequential trace windows
+Antwerp,9,10869,40,2.737,7.000,0.601,0.103,1.376,,gateway/SF/risk state changes across sequential trace windows
+Antwerp,10,10869,40,2.759,7.000,0.597,0.099,1.377,,gateway/SF/risk state changes across sequential trace windows
+Antwerp,11,10869,40,2.783,7.000,0.598,0.097,1.381,,gateway/SF/risk state changes across sequential trace windows
+Antwerp,12,10870,40,2.776,7.000,0.600,0.098,1.397,,gateway/SF/risk state changes across sequential trace windows

@@ -1,0 +1,5 @@
+scenario,matrix,best_method,best_pdr,dr_cigma_pdr,dr_cigma_feasible,dr_gap_to_best
+n360,aloha,DR-CIGMA,0.2149615,0.2149615,True,0.0
+n360,goursaud,DR-CIGMA,0.2923024,0.2923024,True,0.0
+n480,aloha,DR-CIGMA,0.1584849,0.1584849,True,0.0
+n480,goursaud,DR-CIGMA,0.2315274,0.2315274,True,0.0

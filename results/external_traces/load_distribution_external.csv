@@ -1,0 +1,5 @@
+dataset,active_gateways,gateway_receptions,top_gateway_share,gateway_load_gini,sf_values,top_sf_share,slow_sf_ge10_share,gateway_sf_buckets,top_bucket_share,claim_supported
+Brno,38,6670,0.1247376311844078,0.6598516531208078,12,1.0,1.0,38,0.1247376311844078,"gateway/SF load is skewed in real traces, motivating target distribution shaping rather than uniform assumptions"
+Antwerp,44,360249,0.10044441483529448,0.6366834278008215,7 8 9 10 11 12,0.738884757224237,0.09303145772795927,238,0.09859014181857549,"gateway/SF load is skewed in real traces, motivating target distribution shaping rather than uniform assumptions"
+Harbor,5,3778,0.35309687665431444,0.4149285336156696,,,,0,,"gateway/SF load is skewed in real traces, motivating target distribution shaping rather than uniform assumptions"
+SignalQuality,3,2647,0.39138647525500564,0.09469840070520097,7 8 9 10 11 12,0.23057851239669422,0.556198347107438,18,0.09406875708349074,"gateway/SF load is skewed in real traces, motivating target distribution shaping rather than uniform assumptions"

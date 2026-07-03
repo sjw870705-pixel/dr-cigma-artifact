@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the associated DR-CIGMA paper."
+title: "DR-CIGMA Artifact"
+authors:
+  - family-names: Sun
+    given-names: Jingwei
+  - family-names: Wei
+    given-names: Zhen
+version: "1.0.0"
+date-released: "2026-07-03"
+preferred-citation:
+  type: article
+  title: "DR-CIGMA: Risk-Constrained Gateway-SF Load Shaping for Dense LoRaWAN Sensor Networks"
+  authors:
+    - family-names: Sun
+      given-names: Jingwei
+    - family-names: Wei
+      given-names: Zhen
+  year: 2026
+  journal: "ACM Transactions on Sensor Networks"
+

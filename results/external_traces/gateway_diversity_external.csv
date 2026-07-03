@@ -1,0 +1,5 @@
+dataset,messages,multi_gateway_rate,mean_gateway_diversity,p95_gateway_diversity,rssi_spread_p50,rssi_spread_p95,snr_spread_p50,snr_spread_p95,best_margin_p05,single_gateway_weak_rate,multi_gateway_weak_rate,claim_supported
+Brno,1527,0.8343156516044532,4.368041912246235,9,18.0,41.0,15.3,25.7,10.5,0.0,0.0,"gateway diversity and per-gateway signal spread are real, so diversity-aware risk is deployability-relevant"
+Antwerp,130429,0.6928367157610654,2.762031450060953,7,10.0,26.0,,,,,,"gateway diversity and per-gateway signal spread are real, so diversity-aware risk is deployability-relevant"
+Harbor,1488,0.9086021505376344,2.538978494623656,3,16.0,35.0,3.6999999999999993,16.0,,,,"gateway diversity and per-gateway signal spread are real, so diversity-aware risk is deployability-relevant"
+SignalQuality,1210,0.7512396694214876,2.187603305785124,3,15.0,53.0,10.0,23.8,6.0,0.04391891891891892,0.0,"gateway diversity and per-gateway signal spread are real, so diversity-aware risk is deployability-relevant"

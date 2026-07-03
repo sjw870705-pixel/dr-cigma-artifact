@@ -1,0 +1,6 @@
+validation_target,status,evidence_note
+Under-sensitivity risk,supported,SNR+SF margin exists in Brno/SignalQuality and shows weak/near-margin tails.
+Gateway diversity risk,supported,"Brno, Antwerp, Harbor, and SignalQuality expose multi-gateway receptions."
+Gateway/SF load shaping,supported,Antwerp/Brno show skewed gateway loads and non-uniform SF/gateway buckets.
+Capture-aware collision risk,not_supported_or_partial,"These public traces usually contain successfully decoded packets, not overlapping undecoded collisions; capture remains supported mainly by LoED/ns-3 and conditional trace analysis."
+Physical deployment claim,not_supported_or_partial,No public trace contains DR-CIGMA actions or alternating control windows.

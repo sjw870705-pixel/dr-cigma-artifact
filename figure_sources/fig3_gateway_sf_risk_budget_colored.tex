@@ -1,0 +1,147 @@
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage{amsmath}
+\usetikzlibrary{arrows.meta,calc,positioning}
+
+\definecolor{DRBlue}{HTML}{4C78A8}
+\definecolor{DRLightBlue}{HTML}{DCEBFA}
+\definecolor{DROrange}{HTML}{F58518}
+\definecolor{DRLightOrange}{HTML}{FCE2C6}
+\definecolor{DRGreen}{HTML}{54A24B}
+\definecolor{DRRed}{HTML}{E45756}
+\definecolor{DRGray}{HTML}{6E6E6E}
+\definecolor{DRMidGray}{HTML}{B8B8B8}
+\definecolor{DRLightGray}{HTML}{F4F4F4}
+\definecolor{DRPale}{HTML}{F9FBFC}
+
+\tikzset{
+  panel/.style={draw=DRGray, rounded corners=2pt, line width=0.65pt, fill=white},
+  box/.style={draw=#1, rounded corners=2pt, line width=0.6pt, fill=white, align=center, inner sep=2.5pt},
+  arr/.style={-{Latex[length=2.0mm,width=1.5mm]}, line width=0.7pt}
+}
+
+\newcommand{\cell}[5]{%
+  \draw[draw=#4,line width=0.55pt,fill=#3] (#1,#2) rectangle ++(0.78,0.58);
+  \node[font=\sffamily\fontsize{7.5}{9}\selectfont] at ($(#1,#2)+(0.39,0.29)$) {#5};
+}
+
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\sffamily]
+\path[use as bounding box] (0,0) rectangle (15.6,6.6);
+
+\node[panel, minimum width=7.28cm, minimum height=5.88cm, anchor=south west] at (0.15,0.20) {};
+\node[panel, minimum width=7.55cm, minimum height=5.88cm, anchor=south west] at (7.70,0.20) {};
+
+\node[anchor=west,font=\sffamily\bfseries\fontsize{12}{14}\selectfont] at (0.45,5.82)
+  {(a) Gateway-SF pressure map};
+\node[anchor=west,font=\sffamily\bfseries\fontsize{12}{14}\selectfont] at (7.98,5.82)
+  {(b) Cumulative proxy-risk budget};
+
+% Left panel: matrix.
+\def\xzero{1.34}
+\def\yzero{2.20}
+\foreach \j/\sf in {0/SF7,1/SF8,2/SF9,3/SF10,4/SF11,5/SF12} {
+  \node[font=\sffamily\fontsize{8}{9}\selectfont] at ({\xzero+0.39+0.78*\j},{\yzero+2.04}) {\sf};
+}
+\foreach \i/\gw in {0/GW1,1/GW2,2/GW3} {
+  \node[anchor=east,font=\sffamily\fontsize{8}{9}\selectfont] at ({\xzero-0.35},{\yzero+1.45-0.58*\i}) {\gw};
+}
+
+\cell{\xzero+0.00}{\yzero+1.16}{DRLightBlue}{DRBlue}{M}
+\cell{\xzero+0.78}{\yzero+1.16}{DRLightOrange}{DROrange}{H}
+\cell{\xzero+1.56}{\yzero+1.16}{DRLightOrange}{DROrange}{H}
+\cell{\xzero+2.34}{\yzero+1.16}{DRLightBlue}{DRBlue}{M}
+\cell{\xzero+3.12}{\yzero+1.16}{DRPale}{DRMidGray}{L}
+\cell{\xzero+3.90}{\yzero+1.16}{DRPale}{DRMidGray}{L}
+
+\cell{\xzero+0.00}{\yzero+0.58}{DRPale}{DRMidGray}{L}
+\cell{\xzero+0.78}{\yzero+0.58}{DRLightBlue}{DRBlue}{M}
+\cell{\xzero+1.56}{\yzero+0.58}{DRLightOrange}{DROrange}{H}
+\cell{\xzero+2.34}{\yzero+0.58}{DRLightOrange}{DROrange}{H}
+\cell{\xzero+3.12}{\yzero+0.58}{DRLightBlue}{DRBlue}{M}
+\cell{\xzero+3.90}{\yzero+0.58}{DRPale}{DRMidGray}{L}
+
+\cell{\xzero+0.00}{\yzero+0.00}{DRPale}{DRMidGray}{L}
+\cell{\xzero+0.78}{\yzero+0.00}{DRPale}{DRMidGray}{L}
+\cell{\xzero+1.56}{\yzero+0.00}{DRLightBlue}{DRBlue}{M}
+\cell{\xzero+2.34}{\yzero+0.00}{DRLightBlue}{DRBlue}{M}
+\cell{\xzero+3.12}{\yzero+0.00}{DRLightOrange}{DROrange}{H}
+\cell{\xzero+3.90}{\yzero+0.00}{DRLightOrange}{DROrange}{H}
+
+% Routed arrow and annotation.
+\draw[arr,DRBlue] ({\xzero+2.25},{\yzero+1.55}) .. controls ({\xzero+2.90},{\yzero+1.25}) and ({\xzero+3.10},{\yzero+1.05}) .. ({\xzero+3.45},{\yzero+0.88});
+
+% Legend and warning use their own lane, not the matrix.
+\node[anchor=west,align=left,font=\sffamily\fontsize{7}{8}\selectfont] at (6.05,4.55) {bucket\\pressure};
+\draw[draw=DRMidGray,fill=DRPale,line width=0.55pt] (6.08,4.04) rectangle ++(0.26,0.20);
+\node[anchor=west,font=\sffamily\fontsize{6.7}{8}\selectfont] at (6.48,4.14) {low};
+\draw[draw=DRBlue,fill=DRLightBlue,line width=0.55pt] (6.08,3.63) rectangle ++(0.26,0.20);
+\node[anchor=west,font=\sffamily\fontsize{6.7}{8}\selectfont] at (6.48,3.73) {medium};
+\draw[draw=DROrange,fill=DRLightOrange,line width=0.55pt] (6.08,3.22) rectangle ++(0.26,0.20);
+\node[anchor=west,font=\sffamily\fontsize{6.7}{8}\selectfont] at (6.48,3.32) {high};
+
+\draw[DRRed,line width=0.8pt] (6.09,2.38) -- (6.27,2.56);
+\draw[DRRed,line width=0.8pt] (6.09,2.56) -- (6.27,2.38);
+\node[anchor=west,align=left,text=DRRed,font=\sffamily\fontsize{6.4}{7}\selectfont] at (6.42,2.47)
+  {riskier\\ weak-link\\ move};
+
+\node[box=DRGray, fill=DRLightGray, minimum width=5.55cm, minimum height=0.45cm] at (3.60,1.10)
+  {$Q_{g,s}=A_{g,s}+\lambda_C C_{g,s}+\lambda_V V_{g,s}$};
+\node[align=center,text width=6.65cm,font=\sffamily\fontsize{6.5}{7.6}\selectfont] at (3.60,0.64)
+  {bucket pressure combines load, capture pressure, and vulnerability};
+
+% Right panel chart.
+\node[box=DRGray, fill=DRLightGray, minimum width=3.35cm, minimum height=0.34cm] at (10.72,5.12)
+  {illustrative normalized proxy budget};
+
+\def\pl{8.78}
+\def\pb{1.30}
+\def\pw{5.36}
+\def\ph{3.31}
+\draw[line width=0.65pt] (\pl,\pb) -- ({\pl+\pw},\pb);
+\draw[line width=0.65pt] (\pl,\pb) -- (\pl,{\pb+\ph});
+\foreach \v/\lab in {0/0.0,0.25/0.25,0.5/0.50,0.75/0.75,1.0/1.0} {
+  \pgfmathsetmacro{\yy}{\pb+\v*\ph}
+  \draw[DRMidGray,dotted,line width=0.45pt] (\pl,\yy) -- ({\pl+\pw},\yy);
+  \node[anchor=east,font=\sffamily\fontsize{6.5}{8}\selectfont] at ({\pl-0.20},\yy) {\lab};
+}
+\foreach \t in {1,3,5,7,9,11} {
+  \pgfmathsetmacro{\xx}{\pl+(\t-1)/10*\pw}
+  \draw[line width=0.55pt] (\xx,\pb) -- (\xx,{\pb-0.06});
+  \node[anchor=north,font=\sffamily\fontsize{6.5}{8}\selectfont] at (\xx,{\pb-0.17}) {\t};
+}
+\node[font=\sffamily\fontsize{7.8}{9}\selectfont] at ({\pl+\pw/2},{\pb-0.62}) {accepted action index};
+\node[rotate=90,font=\sffamily\fontsize{7.0}{8}\selectfont] at ({\pl-0.82},{\pb+\ph/2-0.15}) {risk budget used};
+
+% Risk curves. Coordinates are precomputed to avoid pgfplots dependencies.
+\draw[DRBlue,line width=0.85pt]
+  (8.78,1.51) -- (9.32,1.75) -- (9.85,1.99) -- (10.39,2.34) -- (10.92,2.61) --
+  (11.46,2.92) -- (11.99,3.20) -- (12.53,3.51) -- (13.06,3.78) -- (13.60,3.99);
+\foreach \x/\y in {8.78/1.51,9.32/1.75,9.85/1.99,10.39/2.34,10.92/2.61,11.46/2.92,11.99/3.20,12.53/3.51,13.06/3.78,13.60/3.99}
+  \fill[DRBlue] (\x,\y) circle (1.8pt);
+\draw[DROrange,dashed,line width=0.85pt]
+  (8.78,1.47) -- (9.32,1.61) -- (9.85,1.85) -- (10.39,2.06) -- (10.92,2.37) --
+  (11.46,2.65) -- (11.99,2.89) -- (12.53,3.13) -- (13.06,3.40) -- (13.60,3.61);
+\foreach \x/\y in {8.78/1.47,9.32/1.61,9.85/1.85,10.39/2.06,10.92/2.37,11.46/2.65,11.99/2.89,12.53/3.13,13.06/3.40,13.60/3.61}
+  \fill[DROrange] (\x,\y) rectangle ++(0.07,0.07);
+\draw[DRBlue,dotted,line width=0.85pt] (\pl,3.99) -- ({\pl+\pw},3.99);
+\draw[DRGreen,dash dot,line width=0.85pt] (\pl,3.71) -- ({\pl+\pw},3.71);
+
+\draw[DRRed,line width=0.8pt] (14.05,4.15) -- (14.23,4.33);
+\draw[DRRed,line width=0.8pt] (14.05,4.33) -- (14.23,4.15);
+\node[anchor=west,align=left,text=DRRed,font=\sffamily\fontsize{6.1}{7}\selectfont] at (12.48,4.48)
+  {rejected only when\\ any proxy budget is exceeded};
+\draw[arr,DRRed] (13.78,4.43) -- (14.03,4.30);
+
+\node[anchor=west,font=\sffamily\fontsize{6.4}{7}\selectfont] at (12.55,2.52) {$R_I(\mathcal A_{acc})$};
+\draw[DRBlue,line width=0.85pt] (12.14,2.52) -- (12.46,2.52);
+\fill[DRBlue] (12.30,2.52) circle (1.8pt);
+\node[anchor=west,font=\sffamily\fontsize{6.4}{7}\selectfont] at (12.55,2.17) {$R_U(\mathcal A_{acc})$};
+\draw[DROrange,dashed,line width=0.85pt] (12.14,2.17) -- (12.46,2.17);
+\fill[DROrange] (12.27,2.13) rectangle ++(0.08,0.08);
+\node[anchor=west,font=\sffamily\fontsize{6.4}{7}\selectfont] at (12.55,1.82) {$B_I$};
+\draw[DRBlue,dotted,line width=0.85pt] (12.14,1.82) -- (12.46,1.82);
+\node[anchor=west,font=\sffamily\fontsize{6.4}{7}\selectfont] at (12.55,1.47) {$B_U$};
+\draw[DRGreen,dash dot,line width=0.85pt] (12.14,1.47) -- (12.46,1.47);
+
+\end{tikzpicture}
+\end{document}

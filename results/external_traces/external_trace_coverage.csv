@@ -1,0 +1,5 @@
+dataset,messages,devices,sf_values,rssi_messages,snr_messages,margin_messages,mean_gateway_diversity,p95_gateway_diversity,max_gateway_diversity,role_in_paper
+Antwerp,130429,,7 8 9 10 11 12,130429,0,0,2.762031450060953,7,10,main evidence for large-scale urban gateway-load skew and SF/gateway distribution
+Brno,1527,1,12,1527,1527,1527,4.368041912246235,9,19,main evidence for multi-gateway SNR/RSSI/SF and diversity-aware risk
+Harbor,1488,3,,1486,1485,0,2.538978494623656,3,4,industrial multi-gateway RSSI/SNR external scenario
+SignalQuality,1210,7,7 8 9 10 11 12,1210,1205,1205,2.187603305785124,3,3,compact multi-receiver SNR/SF sensitivity-margin validation

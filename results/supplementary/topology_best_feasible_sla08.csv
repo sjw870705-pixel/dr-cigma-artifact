@@ -1,0 +1,9 @@
+scenario_id,topology,matrix,dr_pdr,dr_interference,dr_under_sensitivity,best_feasible_baseline,best_baseline_pdr,dr_minus_best_pdr
+n360_g3_c1_b36_clustered,clustered,aloha,0.3978738,0.1434338,0.2009854,ADR,0.3969047,0.0009691000000000005
+n360_g3_c1_b36_clustered,clustered,goursaud,0.50106,0.10192203,0.2009854,ADR,0.4996311,0.0014288999999999552
+n360_g3_c1_b36_edge_heavy,edge_heavy,aloha,0.10844369,0.1347084,0.04214057,FADR-Budget,0.1264133,-0.01796961000000001
+n360_g3_c1_b36_edge_heavy,edge_heavy,goursaud,0.1633544,0.122976,0.04214057,AirTime-Bal,0.2060023,-0.04264789999999999
+n480_g3_c1_b48_clustered,clustered,aloha,0.3185015,0.1606752,0.1743447,ADR,0.3168235,0.0016780000000000128
+n480_g3_c1_b48_clustered,clustered,goursaud,0.4304273,0.11318441,0.1743447,ADR,0.4285682,0.0018591000000000024
+n480_g3_c1_b48_edge_heavy,edge_heavy,aloha,0.07064952,0.1260633,0.03151668,FADR-Budget,0.08581896,-0.015169440000000006
+n480_g3_c1_b48_edge_heavy,edge_heavy,goursaud,0.11172405,0.1160124,0.03151668,FADR-Budget,0.1355904,-0.023866349999999995
