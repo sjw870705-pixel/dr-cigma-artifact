@@ -4,6 +4,8 @@ This repository contains the public artifact for the paper:
 
 **DR-CIGMA: Risk-Constrained Gateway-SF Load Shaping for Dense LoRaWAN Sensor Networks**
 
+Public repository: <https://github.com/sjw870705-pixel/dr-cigma-artifact>
+
 The artifact is organized to reproduce the paper-facing evidence without requiring reviewers to download multi-GB ns-3 packet-conflict logs. It includes the released summary CSV files, figure assets, TikZ figure sources, result-generation scripts, external-trace processing scripts, and detailed diagnostic reports.
 
 ## Repository Layout
@@ -53,4 +55,3 @@ Most released tables can be inspected directly from `results/`. Full replay repr
 ## License
 
 Code is released under the MIT License. The generated tables, figures, and documentation are released for academic review and reuse with citation. Third-party public traces remain under their original dataset licenses.
-
